@@ -1,0 +1,180 @@
+/* --- Estilos unificados y optimizados para el Login (Protección Civil) --- */
+
+/* 1. Fondo y centrado de la pantalla */
+body.login-body {
+    background-color: #f75d11; 
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* 2. Tarjeta blanca contenedora */
+.login-card {
+    background-color: #ffffff; 
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+.login-card h2 {
+    margin-top: 0;
+    color: #333;
+}
+
+.login-card p {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* 3. Campos del formulario */
+.login-card .campo {
+    margin-bottom: 15px;
+}
+
+.login-card .campo label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #444;
+}
+
+.login-card .campo input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* Separador */
+.login-divider {
+    border: 0;
+    border-top: 1px solid #eee;
+    margin: 25px 0 15px 0;
+}
+
+/* Contenedor de administración y textos de ayuda */
+.admin-container {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.admin-container p {
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 8px;
+}
+
+/* 4. Optimización de Botones (Agrupados para no repetir código) */
+.boton-azul-personal, 
+.boton-admin {
+    width: 100%;
+    box-sizing: border-box;
+    border: none;
+    color: white;
+    padding: 12px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 14px; /* Unificado a un tamaño estándar cómodo */
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-weight: bold;/* --- Estilos unificados para la pantalla de Login (Protección Civil) --- */
+body.login-body {
+    background-color: #f75d11; /* Fondo naranja de pantalla */
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-card {
+    background-color: #ffffff; /* Caja o tarjeta en blanco */
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+}
+
+.login-card h2 {
+    margin-top: 0;
+    color: #333;
+}
+
+.login-card p {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Ajustes de los campos dentro de la tarjeta blanca */
+.login-card .campo {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.login-card .campo label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #444;
+}
+
+.login-card .campo input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* Divisor y contenedor de administración */
+.login-divider {
+    border: 0;
+    border-top: 1px solid #eee;
+    margin: 25px 0 15px 0;
+}
+
+.admin-container {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.admin-container p {
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 8px;
+}
+    margin-top: 10px;
+}
+
+/* Colores específicos de cada botón */
+.boton-azul-personal {
+    background-color: #007bff; 
+}
+
+.boton-azul-personal:hover {
+    background-color: #0056b3; 
+}
+
+.boton-admin {
+    background-color: #495057; 
+    margin-top: 5px;
+}
+
+.boton-admin:hover {
+    background-color: #212529; 
+}
